@@ -1,0 +1,172 @@
+﻿fecha_numero,jornada,equipo_local,equipo_visitante,goles_local,goles_visitante,resultado,torneo
+1,Fecha 1 – Resultados,Sport Huancayo,Alianza Atlético,2,1,Local,Apertura 2025
+1,Fecha 1 – Resultados,Melgar,UTC,3,0,Local,Apertura 2025
+1,Fecha 1 – Resultados,Atlético Grau,Ayacucho FC,1,0,Local,Apertura 2025
+1,Fecha 1 – Resultados,Alianza Lima,Cusco FC,3,0,Local,Apertura 2025
+1,Fecha 1 – Resultados,Alianza Universidad,Sporting Cristal,2,2,Empate,Apertura 2025
+1,Fecha 1 – Resultados,Sport Boys,Juan Pablo II,1,0,Local,Apertura 2025
+1,Fecha 1 – Resultados,Comerciantes Unidos,Universitario,1,1,Empate,Apertura 2025
+1,Fecha 1 – Resultados,Cienciano,ADT,2,2,Empate,Apertura 2025
+1,Fecha 1 – Resultados,Los Chankas,Deportivo Garcilaso,2,2,Empate,Apertura 2025
+2,Fecha 2 – Resultados,Cusco FC,Melgar,0,1,Visita,Apertura 2025
+2,Fecha 2 – Resultados,UTC,Deportivo Binacional,0,4,Visita,Apertura 2025
+2,Fecha 2 – Resultados,ADT,Atlético Grau,4,3,Local,Apertura 2025
+2,Fecha 2 – Resultados,Alianza Atlético,Alianza Lima,3,1,Local,Apertura 2025
+2,Fecha 2 – Resultados,Universitario,Cienciano,3,2,Local,Apertura 2025
+2,Fecha 2 – Resultados,Sporting Cristal,Sport Boys,2,1,Local,Apertura 2025
+2,Fecha 2 – Resultados,Juan Pablo II,Sport Huancayo,0,1,Visita,Apertura 2025
+2,Fecha 2 – Resultados,Deportivo Garcilaso,Comerciantes Unidos,2,1,Local,Apertura 2025
+2,Fecha 2 – Resultados,Ayacucho FC,Alianza Universidad,3,2,Local,Apertura 2025
+3,Fecha 3 – Resultados,Alianza Lima,Juan Pablo II,1,0,Local,Apertura 2025
+3,Fecha 3 – Resultados,Comerciantes Unidos,Los Chankas,1,1,Empate,Apertura 2025
+3,Fecha 3 – Resultados,Sport Boys,Ayacucho FC,2,1,Local,Apertura 2025
+3,Fecha 3 – Resultados,Sport Huancayo,Sporting Cristal,0,1,Visita,Apertura 2025
+3,Fecha 3 – Resultados,Cienciano,Deportivo Garcilaso,2,3,Visita,Apertura 2025
+3,Fecha 3 – Resultados,Alianza Universidad,ADT,2,3,Visita,Apertura 2025
+3,Fecha 3 – Resultados,Atlético Grau,Universitario,0,2,Visita,Apertura 2025
+3,Fecha 3 – Resultados,Melgar,Alianza Atlético,2,1,Local,Apertura 2025
+3,Fecha 3 – Resultados,Deportivo Binacional,Cusco FC,1,2,Visita,Apertura 2025
+4,Fecha 4 – Resultados,Los Chankas,Cienciano,0,0,Empate,Apertura 2025
+4,Fecha 4 – Resultados,ADT,Sport Boys,2,2,Empate,Apertura 2025
+4,Fecha 4 – Resultados,Deportivo Garcilaso,Atlético Grau,2,0,Local,Apertura 2025
+4,Fecha 4 – Resultados,Cusco FC,UTC,1,1,Empate,Apertura 2025
+4,Fecha 4 – Resultados,Alianza Atlético,Deportivo Binacional,4,1,Local,Apertura 2025
+4,Fecha 4 – Resultados,Sporting Cristal,Alianza Lima,1,2,Visita,Apertura 2025
+4,Fecha 4 – Resultados,Ayacucho FC,Sport Huancayo,1,1,Empate,Apertura 2025
+4,Fecha 4 – Resultados,Juan Pablo II,Melgar,1,1,Empate,Apertura 2025
+4,Fecha 4 – Resultados,Universitario,Alianza Universidad,4,0,Local,Apertura 2025
+5,Fecha 5 – Resultados,Alianza Universidad,Deportivo Garcilaso,0,0,Empate,Apertura 2025
+5,Fecha 5 – Resultados,Alianza Lima,Ayacucho FC,2,0,Local,Apertura 2025
+5,Fecha 5 – Resultados,UTC,Alianza Atlético,0,0,Empate,Apertura 2025
+5,Fecha 5 – Resultados,Sport Huancayo,ADT,2,1,Local,Apertura 2025
+5,Fecha 5 – Resultados,Melgar,Sporting Cristal,1,0,Local,Apertura 2025
+5,Fecha 5 – Resultados,Sport Boys,Universitario,0,2,Visita,Apertura 2025
+5,Fecha 5 – Resultados,Cienciano,Comerciantes Unidos,3,2,Local,Apertura 2025
+5,Fecha 5 – Resultados,Atlético Grau,Los Chankas,2,1,Local,Apertura 2025
+5,Fecha 5 – Resultados,Deportivo Binacional,Juan Pablo II,2,0,Local,Apertura 2025
+6,Fecha 6 – Resultados,Comerciantes Unidos,Atlético Grau,2,2,Empate,Apertura 2025
+6,Fecha 6 – Resultados,Ayacucho FC,Melgar,2,3,Visita,Apertura 2025
+6,Fecha 6 – Resultados,Alianza Atlético,Cusco FC,2,4,Visita,Apertura 2025
+6,Fecha 6 – Resultados,Universitario,Sport Huancayo,3,1,Local,Apertura 2025
+6,Fecha 6 – Resultados,ADT,Alianza Lima,3,0,Local,Apertura 2025
+6,Fecha 6 – Resultados,Sporting Cristal,Deportivo Binacional,5,0,Local,Apertura 2025
+6,Fecha 6 – Resultados,Deportivo Garcilaso,Sport Boys,4,0,Local,Apertura 2025
+6,Fecha 6 – Resultados,Los Chankas,Alianza Universidad,3,1,Local,Apertura 2025
+6,Fecha 6 – Resultados,Juan Pablo II,UTC,4,2,Local,Apertura 2025
+7,Fecha 7 – Resultados,Deportivo Binacional,Ayacucho FC,1,1,Empate,Apertura 2025
+7,Fecha 7 – Resultados,Sport Huancayo,Deportivo Garcilaso,0,3,Visita,Apertura 2025
+7,Fecha 7 – Resultados,Atlético Grau,Cienciano,1,1,Empate,Apertura 2025
+7,Fecha 7 – Resultados,Melgar,ADT,4,0,Local,Apertura 2025
+7,Fecha 7 – Resultados,Alianza Lima,Universitario,1,1,Empate,Apertura 2025
+7,Fecha 7 – Resultados,Cusco FC,Juan Pablo II,4,2,Local,Apertura 2025
+7,Fecha 7 – Resultados,Sport Boys,Los Chankas,1,1,Empate,Apertura 2025
+7,Fecha 7 – Resultados,UTC,Sporting Cristal,4,1,Local,Apertura 2025
+7,Fecha 7 – Resultados,Alianza Universidad,Comerciantes Unidos,0,2,Visita,Apertura 2025
+8,Fecha 8 – Resultados,Ayacucho FC,UTC,0,1,Visita,Apertura 2025
+8,Fecha 8 – Resultados,Los Chankas,Sport Huancayo,1,3,Visita,Apertura 2025
+8,Fecha 8 – Resultados,Juan Pablo II,Alianza Atlético,1,0,Local,Apertura 2025
+8,Fecha 8 – Resultados,Cienciano,Alianza Universidad,0,1,Visita,Apertura 2025
+8,Fecha 8 – Resultados,Sporting Cristal,Cusco FC,1,0,Local,Apertura 2025
+8,Fecha 8 – Resultados,Comerciantes Unidos,Sport Boys,0,4,Visita,Apertura 2025
+8,Fecha 8 – Resultados,ADT,Deportivo Binacional,1,1,Empate,Apertura 2025
+8,Fecha 8 – Resultados,Universitario,Melgar,4,1,Local,Apertura 2025
+8,Fecha 8 – Resultados,Deportivo Garcilaso,Alianza Lima,0,1,Visita,Apertura 2025
+9,Fecha 9 – Resultados,Alianza Universidad,Atlético Grau,0,0,Empate,Apertura 2025
+9,Fecha 9 – Resultados,Melgar,Deportivo Garcilaso,1,2,Visita,Apertura 2025
+9,Fecha 9 – Resultados,Deportivo Binacional,Universitario,1,3,Visita,Apertura 2025
+9,Fecha 9 – Resultados,Alianza Lima,Los Chankas,1,0,Local,Apertura 2025
+9,Fecha 9 – Resultados,Sport Boys,Cienciano,2,2,Empate,Apertura 2025
+9,Fecha 9 – Resultados,Alianza Atlético,Sporting Cristal,1,0,Local,Apertura 2025
+9,Fecha 9 – Resultados,Cusco FC,Ayacucho FC,3,0,Local,Apertura 2025
+9,Fecha 9 – Resultados,UTC,ADT,0,1,Visita,Apertura 2025
+9,Fecha 9 – Resultados,Sport Huancayo,Comerciantes Unidos,4,2,Local,Apertura 2025
+10,Fecha 10 – Resultados,Ayacucho FC,Alianza Atlético,0,2,Visita,Apertura 2025
+10,Fecha 10 – Resultados,Comerciantes Unidos,Alianza Lima,0,1,Visita,Apertura 2025
+10,Fecha 10 – Resultados,Deportivo Garcilaso,Deportivo Binacional,0,1,Visita,Apertura 2025
+10,Fecha 10 – Resultados,Los Chankas,Melgar,1,1,Empate,Apertura 2025
+10,Fecha 10 – Resultados,Atlético Grau,Sport Boys,3,3,Empate,Apertura 2025
+10,Fecha 10 – Resultados,Universitario,UTC,6,0,Local,Apertura 2025
+10,Fecha 10 – Resultados,Sporting Cristal,Juan Pablo II,3,2,Local,Apertura 2025
+10,Fecha 10 – Resultados,ADT,Cusco FC,2,1,Local,Apertura 2025
+10,Fecha 10 – Resultados,Cienciano,Sport Huancayo,2,1,Local,Apertura 2025
+11,Fecha 11 – Resultados,Melgar,Comerciantes Unidos,1,1,Empate,Apertura 2025
+11,Fecha 11 – Resultados,Sport Huancayo,Atlético Grau,3,0,Local,Apertura 2025
+11,Fecha 11 – Resultados,Alianza Lima,Cienciano,0,1,Visita,Apertura 2025
+11,Fecha 11 – Resultados,UTC,Deportivo Garcilaso,2,1,Local,Apertura 2025
+11,Fecha 11 – Resultados,Juan Pablo II,Ayacucho FC,0,0,Empate,Apertura 2025
+11,Fecha 11 – Resultados,Cusco FC,Universitario,2,0,Local,Apertura 2025
+11,Fecha 11 – Resultados,Sport Boys,Alianza Universidad,4,2,Local,Apertura 2025
+11,Fecha 11 – Resultados,Alianza Atlético,ADT,2,0,Local,Apertura 2025
+11,Fecha 11 – Resultados,Deportivo Binacional,Los Chankas,1,2,Visita,Apertura 2025
+12,Fecha 12 – Resultados,Comerciantes Unidos,Deportivo Binacional,1,1,Empate,Apertura 2025
+12,Fecha 12 – Resultados,Ayacucho FC,Sporting Cristal,1,4,Visita,Apertura 2025
+12,Fecha 12 – Resultados,Atlético Grau,Alianza Lima,1,1,Empate,Apertura 2025
+12,Fecha 12 – Resultados,Cienciano,Melgar,1,2,Visita,Apertura 2025
+12,Fecha 12 – Resultados,Los Chankas,UTC,2,1,Local,Apertura 2025
+12,Fecha 12 – Resultados,ADT,Juan Pablo II,2,2,Empate,Apertura 2025
+12,Fecha 12 – Resultados,Deportivo Garcilaso,Cusco FC,1,3,Visita,Apertura 2025
+12,Fecha 12 – Resultados,Universitario,Alianza Atlético,0,1,Visita,Apertura 2025
+12,Fecha 12 – Resultados,Alianza Universidad,Sport Huancayo,0,1,Visita,Apertura 2025
+13,Fecha 13 – Resultados,Alianza Atlético,Deportivo Garcilaso,1,0,Local,Apertura 2025
+13,Fecha 13 – Resultados,UTC,Comerciantes Unidos,2,0,Local,Apertura 2025
+13,Fecha 13 – Resultados,Sporting Cristal,ADT,2,1,Local,Apertura 2025
+13,Fecha 13 – Resultados,Cusco FC,Los Chankas,3,3,Empate,Apertura 2025
+13,Fecha 13 – Resultados,Sport Huancayo,Sport Boys,1,0,Local,Apertura 2025
+13,Fecha 13 – Resultados,Juan Pablo II,Universitario,2,0,Local,Apertura 2025
+13,Fecha 13 – Resultados,Melgar,Atlético Grau,1,1,Empate,Apertura 2025
+13,Fecha 13 – Resultados,Deportivo Binacional,Cienciano,1,1,Empate,Apertura 2025
+13,Fecha 13 – Resultados,Alianza Lima,Alianza Universidad,2,0,Local,Apertura 2025
+14,Fecha 14 – Resultados,Universitario,Sporting Cristal,2,0,Local,Apertura 2025
+14,Fecha 14 – Resultados,Alianza Universidad,Melgar,1,1,Empate,Apertura 2025
+14,Fecha 14 – Resultados,Sport Boys,Alianza Lima,0,1,Visita,Apertura 2025
+14,Fecha 14 – Resultados,Comerciantes Unidos,Cusco FC,1,2,Visita,Apertura 2025
+14,Fecha 14 – Resultados,Atlético Grau,Deportivo Binacional,3,0,Local,Apertura 2025
+14,Fecha 14 – Resultados,Cienciano,UTC,6,1,Local,Apertura 2025
+14,Fecha 14 – Resultados,ADT,Ayacucho FC,0,1,Visita,Apertura 2025
+14,Fecha 14 – Resultados,Los Chankas,Alianza Atlético,1,2,Visita,Apertura 2025
+14,Fecha 14 – Resultados,Deportivo Garcilaso,Juan Pablo II,4,0,Local,Apertura 2025
+15,Fecha 15 – Resultados,Alianza Atlético,Comerciantes Unidos,3,0,Local,Apertura 2025
+15,Fecha 15 – Resultados,UTC,Atlético Grau,0,2,Visita,Apertura 2025
+15,Fecha 15 – Resultados,Cusco FC,Cienciano,0,0,Empate,Apertura 2025
+15,Fecha 15 – Resultados,Melgar,Sport Boys,2,1,Local,Apertura 2025
+15,Fecha 15 – Resultados,Juan Pablo II,Los Chankas,3,0,Local,Apertura 2025
+15,Fecha 15 – Resultados,Alianza Lima,Sport Huancayo,0,0,Empate,Apertura 2025
+15,Fecha 15 – Resultados,Sporting Cristal,Deportivo Garcilaso,3,2,Local,Apertura 2025
+15,Fecha 15 – Resultados,Ayacucho FC,Universitario,0,1,Visita,Apertura 2025
+15,Fecha 15 – Resultados,Deportivo Binacional,Alianza Universidad,1,1,Empate,Apertura 2025
+16,Fecha 16 – Resultados,Atlético Grau,Cusco FC,0,0,Empate,Apertura 2025
+16,Fecha 16 – Resultados,Alianza Universidad,UTC,1,2,Visita,Apertura 2025
+16,Fecha 16 – Resultados,Universitario,ADT,5,0,Local,Apertura 2025
+16,Fecha 16 – Resultados,Sport Huancayo,Melgar,2,2,Empate,Apertura 2025
+16,Fecha 16 – Resultados,Los Chankas,Sporting Cristal,3,1,Local,Apertura 2025
+16,Fecha 16 – Resultados,Deportivo Garcilaso,Ayacucho FC,2,1,Local,Apertura 2025
+16,Fecha 16 – Resultados,Sport Boys,Deportivo Binacional,3,1,Local,Apertura 2025
+16,Fecha 16 – Resultados,Comerciantes Unidos,Juan Pablo II,3,0,Local,Apertura 2025
+16,Fecha 16 – Resultados,Cienciano,Alianza Atlético,3,2,Local,Apertura 2025
+17,Fecha 17 – Resultados,Ayacucho FC,Los Chankas,1,2,Visita,Apertura 2025
+17,Fecha 17 – Resultados,Juan Pablo II,Cienciano,2,2,Empate,Apertura 2025
+17,Fecha 17 – Resultados,Deportivo Binacional,Sport Huancayo,1,0,Local,Apertura 2025
+17,Fecha 17 – Resultados,ADT,Deportivo Garcilaso,0,0,Empate,Apertura 2025
+17,Fecha 17 – Resultados,UTC,Sport Boys,1,1,Empate,Apertura 2025
+17,Fecha 17 – Resultados,Melgar,Alianza Lima,0,1,Visita,Apertura 2025
+17,Fecha 17 – Resultados,Sporting Cristal,Comerciantes Unidos,2,0,Local,Apertura 2025
+17,Fecha 17 – Resultados,Alianza Atlético,Atlético Grau,2,1,Local,Apertura 2025
+17,Fecha 17 – Resultados,Cusco FC,Alianza Universidad,4,1,Local,Apertura 2025
+18,Fecha 18 – Resultados,Sport Huancayo,UTC,1,0,Local,Apertura 2025
+18,Fecha 18 – Resultados,Los Chankas,ADT,1,1,Empate,Apertura 2025
+18,Fecha 18 – Resultados,Comerciantes Unidos,Ayacucho FC,0,1,Visita,Apertura 2025
+18,Fecha 18 – Resultados,Cienciano,Sporting Cristal,1,1,Empate,Apertura 2025
+18,Fecha 18 – Resultados,Alianza Universidad,Alianza Atlético,2,0,Local,Apertura 2025
+18,Fecha 18 – Resultados,Alianza Lima,Deportivo Binacional,5,1,Local,Apertura 2025
+18,Fecha 18 – Resultados,Sport Boys,Cusco FC,1,2,Visita,Apertura 2025
+18,Fecha 18 – Resultados,Atlético Grau,Juan Pablo II,2,0,Local,Apertura 2025
+18,Fecha 18 – Resultados,Deportivo Garcilaso,Universitario,0,1,Visita,Apertura 2025
+19,Fecha 19 – Resultados,ADT,Comerciantes Unidos,1,0,Local,Apertura 2025
+19,Fecha 19 – Resultados,Deportivo Binacional,Melgar,1,1,Empate,Apertura 2025
+19,Fecha 19 – Resultados,UTC,Alianza Lima,0,0,Empate,Apertura 2025
+19,Fecha 19 – Resultados,Universitario,Los Chankas,0,0,Empate,Apertura 2025
+19,Fecha 19 – Resultados,Alianza Atlético,Sport Boys,1,0,Local,Apertura 2025
+19,Fecha 19 – Resultados,Sporting Cristal,Atlético Grau,2,1,Local,Apertura 2025
+19,Fecha 19 – Resultados,Ayacucho FC,Cienciano,1,0,Local,Apertura 2025
+19,Fecha 19 – Resultados,Juan Pablo II,Alianza Universidad,1,0,Local,Apertura 2025
+19,Fecha 19 – Resultados,Cusco FC,Sport Huancayo,3,0,Local,Apertura 2025
