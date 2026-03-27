@@ -2,9 +2,6 @@
 
 Proyecto de Web Scraping y visualización de datos sobre los resultados
 del Torneo Apertura 2025 de la Liga 1 Perú.
-
-![Dashboard](images/dashboard1.png)
-
 ---
 
 ## 🛠️ Herramientas utilizadas
@@ -68,4 +65,4 @@ con fines exclusivamente educativos y de aprendizaje.
 
 ## 👤 Autor
 
-Tu Nombre — [LinkedIn](https://www.linkedin.com/in/andreschurampi14/) · [GitHub](https://github.com/LordEnnard14)
+[LinkedIn](https://www.linkedin.com/in/andreschurampi14/) · [GitHub](https://github.com/LordEnnard14)
